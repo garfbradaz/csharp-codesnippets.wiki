@@ -1,0 +1,1 @@
+[Contribute](https://github.com/garfbradaz/csharp-codesnippets/blob/master/.github/CONTRIBUTING.md)
