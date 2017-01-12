@@ -1,2 +1,2 @@
--[Contribute](https://github.com/garfbradaz/csharp-codesnippets/blob/master/.github/CONTRIBUTING.md)
--[Help Wanted Issues List](https://github.com/garfbradaz/csharp-codesnippets/labels/help%20wanted)
+* [Contribute](https://github.com/garfbradaz/csharp-codesnippets/blob/master/.github/CONTRIBUTING.md)
+* [Help Wanted Issues List](https://github.com/garfbradaz/csharp-codesnippets/labels/help%20wanted)
