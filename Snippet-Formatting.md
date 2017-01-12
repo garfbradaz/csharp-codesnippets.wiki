@@ -1,4 +1,4 @@
-# Directory Structure for Repository:
+## Directory Structure for Repository:
 
 If you are creating a new snippet, then please make sure you follow the below directory and naming structure for your files.
 
